@@ -1,0 +1,45 @@
+
+# Netflix Data Cleaning and Preprocessing
+
+## Project Overview
+This project focuses on cleaning and preprocessing
+the Netflix Movies and TV Shows dataset using Python
+and Pandas.
+
+## Objective
+To identify and handle missing values, duplicate
+records, inconsistent text formats and incorrect
+data types.
+
+## Tools Used
+- Python
+- Google Colab
+- Pandas
+- NumPy
+
+## Dataset
+Netflix Movies and TV Shows dataset.
+
+## Data Cleaning Steps
+1. Dataset inspection
+2. Missing value identification and treatment
+3. Duplicate record removal
+4. Text standardization
+5. Date format conversion
+6. Data type correction
+7. Outlier detection
+8. Exporting cleaned dataset
+
+## Files Included
+- netflix_cleaning.ipynb
+- netflix_cleaned.csv
+- README.md
+- screenshots/
+
+## Conclusion
+The project demonstrates practical data cleaning
+and preprocessing techniques using Python and Pandas.
+The cleaned dataset is prepared for further analysis.
+
+## Author
+Harshit
